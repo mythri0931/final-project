@@ -1,4 +1,5 @@
 #!/bin/bash
+# Added input prompts for simple interest calculation
 
 echo "Simple Interest Calculator"
 
